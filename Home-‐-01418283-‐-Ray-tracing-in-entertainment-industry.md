@@ -12,4 +12,12 @@ The course utilizes Python for all exercises. This choice makes the course acces
 
 # 10 Weeks of course foundation
 
-The course material is divided into manageable 10-week lessons. Each week will introduce new concepts and provide hands-on exercises to solidify your understanding.
+The course material is divided into manageable 10-week lessons. Each week will introduce new concepts and provide hands-on exercises to solidify your understanding. The side panel lists the complete 10-week lessons.
+
+<img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/66-2-work1.png" width="320">
+<img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/66-2-work2.png" width="320">
+<img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/66-2-work3.png" width="320">
+
+
+*** The course is provided to undergraduate students of Computer Science program, Faculty of Science, Kasetsart University.
+
