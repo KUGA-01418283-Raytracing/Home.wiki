@@ -1,7 +1,15 @@
-Welcome to the KUGA Ray tracing course wiki!
+# What is Ray Tracing?
 
-Ray tracing is an algorithm for computer generated image. It aims for solving the light tranport problem which is used to produce photo-realistic images.
+Ray tracing is a powerful rendering technique used in computer graphics to create incredibly realistic images. It simulates the way light travels in the real world, allowing for accurate lighting effects and shadows.
 
-The course is designed to provide fundamental concepts of ray tracing from the ground up.
+# Course Structure
 
-The provided practices were written in python as the course would like to reach wider audiences. 
+This course is designed to take you on a journey from the fundamentals of ray tracing to creating your own stunning images. We'll build your knowledge step-by-step, ensuring a solid understanding of the core concepts.
+
+# Learning with Python
+
+The course utilizes Python for all exercises. This choice makes the course accessible to a wider audience, even those with no prior programming experience. Python's clear syntax and extensive libraries make it a perfect language for learning ray tracing.
+
+# 10 Weeks of course foundation
+
+The course material is divided into manageable 10-week lessons. Each week will introduce new concepts and provide hands-on exercises to solidify your understanding.
