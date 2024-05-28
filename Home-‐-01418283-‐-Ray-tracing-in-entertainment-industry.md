@@ -21,7 +21,7 @@ The course material is divided into manageable 10-week lessons. Each week will i
 
 # Course Lecture
 
-The course outline and description are provided [Course outline](https://github.com/KUGA-01418283-Raytracing/Home/wiki/Course-Lecture).
+The course outline and description are provided [here](https://github.com/KUGA-01418283-Raytracing/Home/wiki/Course-Lecture).
 
 
 *** The course is provided to undergraduate students of Computer Science program, Faculty of Science, Kasetsart University.
