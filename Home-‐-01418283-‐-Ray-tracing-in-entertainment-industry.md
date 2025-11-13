@@ -17,6 +17,9 @@ The course material is divided into manageable 10-week lessons. Each week will i
 <img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/66-2-work1.png" width="320">
 <img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/66-2-work2.png" width="320">
 <img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/66-2-work3.png" width="320">
+<img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/67-1-work1.png" width="320">
+<img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/67-1-work2.png" width="320">
+<img src="https://github.com/KUGA-01418283-Raytracing/.github/blob/main/student-works/67-1-work3.png" width="320">
 
 
 # Course Lecture
